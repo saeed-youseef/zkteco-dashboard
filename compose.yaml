@@ -1,0 +1,16 @@
+name: zkteco-dashboard
+services:
+  console:
+    build: .
+    network_mode: host
+    env_file: .env
+    restart: "no"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 256m
+    pids_limit: 64
+    logging:
+      driver: "none"
+    init: true

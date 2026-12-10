@@ -1,0 +1,6 @@
+.env
+node_modules/
+*.log
+*.jsonl
+employees.json
+attendance.json
